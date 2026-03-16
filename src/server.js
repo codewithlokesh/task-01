@@ -11,9 +11,6 @@ dbConnect().then(() => {
 }).catch((err) => {
     console.log("MongoDB Connection Failled !!", err)
 })
-app.get("/user", (req, res) => {
-    res.send("Creating user")
-})
 
 
 app.use(express.json())
